@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: "npm" # See documentation for possible values
+    directory: "/" # Location of package manifests
+    schedule:
+      interval: "daily"
+    # Wait for 5 days after a new version or security update is released before creating a PR
+    cooldown:
+      default-days: 5
+    allow:
+      - dependency-name: "exp-*"
+      - dependency-name: "eslint-config-exp"
+      - dependency-name: "@bonniernews/*"
+      - dependency-name: "@expressen/*"
+      - dependency-name: "depsane"

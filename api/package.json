@@ -1,0 +1,39 @@
+{
+  "name": "nodestarterapp",
+  "version": "0.0.3",
+  "description": "Empty starter app for Bonnier News node backend apps",
+  "type": "module",
+  "main": "app.js",
+  "homepage": "https://github.com/BonnierNews/node-starterapp",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:BonnierNews/node-starterapp.git"
+  },
+  "scripts": {
+    "start": "NODE_ENV=development node app.js",
+    "dev": "NODE_ENV=development node --watch app.js",
+    "test": ":> logs/test.log && NODE_ENV=test mocha",
+    "lint": "eslint ."
+  },
+  "author": "Bonnier News AB",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@bonniernews/logger": "^0.0.13",
+    "exp-config": "^5.0.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@bonniernews/eslint-config": "^3.0.0",
+    "@bonniernews/stayput": "^0.1.2",
+    "chai": "^6.2.0",
+    "eslint": "^9.38.0",
+    "mocha": "^11.7.5",
+    "mocha-cakes-2": "^3.3.0",
+    "nock": "^14.0.10",
+    "supertest": "^7.1.4"
+  },
+  "overrides": {
+    "serialize-javascript": "7.0.5"
+  }
+}
