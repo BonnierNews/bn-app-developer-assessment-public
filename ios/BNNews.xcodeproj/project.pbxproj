@@ -6,53 +6,38 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		152D9BF9E5268BE223A01AC7 /* ArticleLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D7EB2F0D2FCDCAE6FA4592 /* ArticleLinks.swift */; };
-		209C5B8D1E907B53EF6FAD07 /* NewsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CF3C45F0DCADCE7C583C960 /* NewsViewModel.swift */; };
-		42EBEAA234331880E7EF8F53 /* NewsAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E678D9AD3998E51A2B02677 /* NewsAPI.swift */; };
-		7DE58256920681EC89977905 /* PublishedTimeFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D0EF60563753332EB669D4 /* PublishedTimeFormatter.swift */; };
-		917024BD5F772EBCFD57BC65 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FE084F7BB43DA57535EB2EB /* AppConfig.swift */; };
-		988A428BF5EBA02DFD729C6E /* NewsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A70715B83CFBEC2E700A450 /* NewsView.swift */; };
-		A15AE73DD673D384C6F968ED /* BNNewsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CB6DE9FF272B3D936999713 /* BNNewsApp.swift */; };
-		AD33F8EC6F1B5E1F08E2E6AD /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 8E146673096EA58B3AF92E6C /* Localizable.strings */; };
-		EFF9AC40E032E447F6052CE7 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD2F1F4840683130A97C0EE5 /* Models.swift */; };
-		F13C49302ECB5831B3A29C80 /* TeaserRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D1EE28922DF3E0CB589031D /* TeaserRow.swift */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXFileReference section */
-		0109EA051D69A5552D2517F4 /* sv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sv; path = sv.lproj/Localizable.strings; sourceTree = "<group>"; };
-		18D0EF60563753332EB669D4 /* PublishedTimeFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PublishedTimeFormatter.swift; sourceTree = "<group>"; };
-		1A70715B83CFBEC2E700A450 /* NewsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsView.swift; sourceTree = "<group>"; };
-		20138BBC6802A1E6AD6B0E45 /* BNNews.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BNNews.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		23D7EB2F0D2FCDCAE6FA4592 /* ArticleLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleLinks.swift; sourceTree = "<group>"; };
-		2FE084F7BB43DA57535EB2EB /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
-		3E678D9AD3998E51A2B02677 /* NewsAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsAPI.swift; sourceTree = "<group>"; };
-		6CF3C45F0DCADCE7C583C960 /* NewsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsViewModel.swift; sourceTree = "<group>"; };
-		6D1EE28922DF3E0CB589031D /* TeaserRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeaserRow.swift; sourceTree = "<group>"; };
-		8CB6DE9FF272B3D936999713 /* BNNewsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BNNewsApp.swift; sourceTree = "<group>"; };
-		DC4D7071A55FD0257F431EE9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		DD2F1F4840683130A97C0EE5 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		20138BBC6802A1E6AD6B0E45 /* BNNews.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BNNews.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B811B2B530B465D700C9171A /* Exceptions for "BNNews" folder in "BNNews" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 81F4605009D75CD23BF9E6BB /* BNNews */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B811B2A930B465D600C9171A /* BNNews */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B811B2B530B465D700C9171A /* Exceptions for "BNNews" folder in "BNNews" target */,
+			);
+			path = BNNews;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXGroup section */
 		57CCC53AC90177C18AE0ADAF = {
 			isa = PBXGroup;
 			children = (
-				5E9B27FC2E28A0125A2E2C44 /* BNNews */,
+				B811B2A930B465D600C9171A /* BNNews */,
 				8193D11DD80069BDFC986A79 /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		5E9B27FC2E28A0125A2E2C44 /* BNNews */ = {
-			isa = PBXGroup;
-			children = (
-				DC4D7071A55FD0257F431EE9 /* Info.plist */,
-				FA7CEF924BF5BB64C2032B3E /* App */,
-				ACFBBBBF8A4BA9315818A245 /* Data */,
-				FE26307C00DC3F740D8FDAFF /* News */,
-				EB8793EDBAB096FD9B0ED0E0 /* Resources */,
-			);
-			path = BNNews;
 			sourceTree = "<group>";
 		};
 		8193D11DD80069BDFC986A79 /* Products */ = {
@@ -61,44 +46,6 @@
 				20138BBC6802A1E6AD6B0E45 /* BNNews.app */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		ACFBBBBF8A4BA9315818A245 /* Data */ = {
-			isa = PBXGroup;
-			children = (
-				DD2F1F4840683130A97C0EE5 /* Models.swift */,
-				3E678D9AD3998E51A2B02677 /* NewsAPI.swift */,
-			);
-			path = Data;
-			sourceTree = "<group>";
-		};
-		EB8793EDBAB096FD9B0ED0E0 /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				8E146673096EA58B3AF92E6C /* Localizable.strings */,
-			);
-			path = Resources;
-			sourceTree = "<group>";
-		};
-		FA7CEF924BF5BB64C2032B3E /* App */ = {
-			isa = PBXGroup;
-			children = (
-				2FE084F7BB43DA57535EB2EB /* AppConfig.swift */,
-				8CB6DE9FF272B3D936999713 /* BNNewsApp.swift */,
-			);
-			path = App;
-			sourceTree = "<group>";
-		};
-		FE26307C00DC3F740D8FDAFF /* News */ = {
-			isa = PBXGroup;
-			children = (
-				23D7EB2F0D2FCDCAE6FA4592 /* ArticleLinks.swift */,
-				1A70715B83CFBEC2E700A450 /* NewsView.swift */,
-				6CF3C45F0DCADCE7C583C960 /* NewsViewModel.swift */,
-				18D0EF60563753332EB669D4 /* PublishedTimeFormatter.swift */,
-				6D1EE28922DF3E0CB589031D /* TeaserRow.swift */,
-			);
-			path = News;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -115,6 +62,9 @@
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (
+				B811B2A930B465D600C9171A /* BNNews */,
+			);
 			name = BNNews;
 			packageProductDependencies = (
 			);
@@ -130,8 +80,6 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
-				TargetAttributes = {
-				};
 			};
 			buildConfigurationList = 67A2A602474172DEB5B34679 /* Build configuration list for PBXProject "BNNews" */;
 			developmentRegion = sv;
@@ -157,7 +105,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AD33F8EC6F1B5E1F08E2E6AD /* Localizable.strings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -168,30 +115,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				917024BD5F772EBCFD57BC65 /* AppConfig.swift in Sources */,
-				152D9BF9E5268BE223A01AC7 /* ArticleLinks.swift in Sources */,
-				A15AE73DD673D384C6F968ED /* BNNewsApp.swift in Sources */,
-				EFF9AC40E032E447F6052CE7 /* Models.swift in Sources */,
-				42EBEAA234331880E7EF8F53 /* NewsAPI.swift in Sources */,
-				988A428BF5EBA02DFD729C6E /* NewsView.swift in Sources */,
-				209C5B8D1E907B53EF6FAD07 /* NewsViewModel.swift in Sources */,
-				7DE58256920681EC89977905 /* PublishedTimeFormatter.swift in Sources */,
-				F13C49302ECB5831B3A29C80 /* TeaserRow.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXVariantGroup section */
-		8E146673096EA58B3AF92E6C /* Localizable.strings */ = {
-			isa = PBXVariantGroup;
-			children = (
-				0109EA051D69A5552D2517F4 /* sv */,
-			);
-			name = Localizable.strings;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		1874663AF6E64257528B3248 /* Debug */ = {
@@ -199,6 +126,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 7ZGAATP843;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = BNNews/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -339,6 +267,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 7ZGAATP843;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = BNNews/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
