@@ -69,14 +69,8 @@ trafik tillåts bara mot `10.0.2.2` och `localhost` (`res/xml/network_security_c
 
 ## iOS
 
-Kräver Xcode 16 eller senare. Projektfilen genereras från `project.yml` med
-[XcodeGen](https://github.com/yonaskolb/XcodeGen) men är incheckad, så det räcker att öppna
-`ios/BNNews.xcodeproj`. Kör efter att ha lagt till eller tagit bort filer:
-
-```bash
-cd ios
-xcodegen generate
-```
+Kräver Xcode 16 eller senare. Öppna `ios/BNNews.xcodeproj` och kör schemat `BNNews` i en
+simulator. Filer som läggs till i `ios/BNNews/` plockas upp automatiskt av Xcode.
 
 Appen anropar `http://localhost:3000`. App Transport Security tillåter bara okrypterad trafik
 mot lokala adresser (`NSAllowsLocalNetworking`).
